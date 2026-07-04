@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Статусы лидов</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="nav">
+        <a class="nav__link" href="index.html">Форма</a>
+        <a class="nav__link" href="statuses.html">Статусы</a>
+    </nav>
+
+    <div class="filter">
+        <label class="filter__label">С <input class="filter__input" type="date" id="dateFrom"></label>
+        <label class="filter__label">По <input class="filter__input" type="date" id="dateTo"></label>
+        <button class="filter__btn" id="loadBtn">Показать</button>
+    </div>
+
+    <table class="leads">
+        <thead>
+            <tr>
+                <th class="leads__th">id</th>
+                <th class="leads__th">email</th>
+                <th class="leads__th">status</th>
+                <th class="leads__th">ftd</th>
+            </tr>
+        </thead>
+        <tbody id="leadsBody"></tbody>
+    </table>
+
+    <script src="js/statuses.js"></script>
+</body>
+</html>

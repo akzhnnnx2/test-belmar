@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отправка лида</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="nav">
+        <a class="nav__link" href="index.html">Форма</a>
+        <a class="nav__link" href="statuses.html">Статусы</a>
+    </nav>
+
+    <form class="form" id="leadForm">
+        <input class="form__input" name="firstName" placeholder="Имя" required>
+        <input class="form__input" name="lastName" placeholder="Фамилия" required>
+        <input class="form__input" name="phone" placeholder="Телефон" required>
+        <input class="form__input" name="email" type="email" placeholder="Email" required>
+        <button class="form__btn" type="submit">Отправить</button>
+        <p class="form__msg" id="msg"></p>
+    </form>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

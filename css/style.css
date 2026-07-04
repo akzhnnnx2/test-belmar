@@ -1,0 +1,6 @@
+body { font-family: sans-serif; margin: 20px; }
+.nav__link { margin-right: 10px; }
+.form { display: flex; flex-direction: column; gap: 8px; max-width: 300px; margin-top: 20px; }
+.filter { margin: 20px 0; }
+.leads { border-collapse: collapse; }
+.leads__th, .leads td { border: 1px solid #ccc; padding: 5px 10px; }
